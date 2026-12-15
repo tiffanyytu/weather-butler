@@ -79,6 +79,8 @@ The sketch uses ultrasonic time-of-flight measurements, exponential smoothing, h
 
 ## Demo
 
+[Watch the full voice-over demo on YouTube.](https://www.youtube.com/shorts/X1yv-Ufm9Jo)
+
 <!-- Add the actual video or GIF at media/demo.gif and uncomment the next line.
 ![Weather Butler: sleeping, greeting, and revealing the weather](media/demo.gif)
 --><img width="800" height="1422" alt="weather-butler-gif-comp" src="https://github.com/user-attachments/assets/5a6b468d-6103-4fe5-9eba-8a84ea058eb0" />
