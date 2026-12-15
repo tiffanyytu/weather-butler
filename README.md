@@ -64,7 +64,7 @@ The divider reduces a nominal 5V echo to 3V. Connect all grounds together. Disco
 
 1. Install Arduino IDE and the Espressif ESP32 board package. Select **ESP32 Dev Module** and the port corresponding to your board.
 2. Install **TFT_eSPI**, **ESP32Servo**, and **Arduino_JSON** using Library Manager. In TFT_eSPI's `User_Setup_Select.h`, select `User_Setups/Setup25_TTGO_T_Display.h` for the original LILYGO T-Display instead of the default setup.
-3. Wire the circuit as shown above. Open [weather-butler.ino](arduino/weather_butler/weather-butler.ino).
+3. Wire the circuit as shown above. Open [weather-butler.ino](arduino/weather-butler/weather-butler.ino).
 4. Set the Wi-Fi SSID and password for your network. Keep any private Wi-Fi password out of your public repository. The sketch defaults to NYC; change the coordinates and timezone in `WEATHER_URL` for another location.
 5. Upload the sketch. Open Serial Monitor at **115200 baud** and verify distance readings and weather data. Approach the sensor to test all three interaction states.
 6. Print the [enclosure](cad/Weather-Enclosure-final.stl) and [umbrella horn](cad/UmbrellaServoHorn.stl). Install the sensor with its transducers facing forward and header pins facing up, align the LCD with its window, and mount the servo with its shaft projecting forward. Route USB-C through the side opening. Secure components and check the horn's clearance through its full sweep. Use the servo's 90° rest position to align the horn sideways before testing.
