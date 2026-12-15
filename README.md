@@ -1,4 +1,3 @@
-<img width="837" height="600" alt="wb-circuit" src="https://github.com/user-attachments/assets/d39831e4-0af0-4b4a-9261-8bf2203411e8" />
 # Weather Butler
 
 **A proximity-activated, tangible weather companion.**
@@ -39,7 +38,7 @@ The forecast displays the current temperature and weather conditions alongside t
 <!-- Add docs/circuit.png after creating the Fritzing diagram and uncomment:
 ![Fritzing diagram of the Weather Butler circuit](docs/circuit.png)
 -->
-[Insert the Fritzing circuit diagram before submitting.]
+<img width="837" height="600" alt="wb-circuit" src="https://github.com/user-attachments/assets/d39831e4-0af0-4b4a-9261-8bf2203411e8" />
 
 | Component | Connection |
 | --- | --- |
