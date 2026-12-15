@@ -12,8 +12,6 @@ Created independently by Tiffany Tu for COMS BC3930: Creative Embedded Systems.
 ![Weather Butler: sleeping, greeting, and revealing the weather](media/demo.gif)
 --><img width="800" height="1422" alt="weather-butler-gif-comp" src="https://github.com/user-attachments/assets/5a6b468d-6103-4fe5-9eba-8a84ea058eb0" />
 
-[Insert demo GIF before submitting.]
-
 
 [Read more about the design and development process on my blog.](https://app.notion.com/p/Final-Project-4374a92f475b80efb4d4d1a3838b7c0d?source=copy_link)
 
