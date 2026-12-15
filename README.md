@@ -6,15 +6,6 @@ Weather Butler extends my Module 4 umbrella notification system into an interact
 
 Created independently by Tiffany Tu for COMS BC3930: Creative Embedded Systems.
 
-## Demo
-
-<!-- Add the actual video or GIF at media/demo.gif and uncomment the next line.
-![Weather Butler: sleeping, greeting, and revealing the weather](media/demo.gif)
---><img width="800" height="1422" alt="weather-butler-gif-comp" src="https://github.com/user-attachments/assets/5a6b468d-6103-4fe5-9eba-8a84ea058eb0" />
-
-
-[Read more about the design and development process on my blog.](https://app.notion.com/p/Final-Project-4374a92f475b80efb4d4d1a3838b7c0d?source=copy_link)
-
 ## How it works
 
 | Distance (nominal) | Interaction |
@@ -85,6 +76,14 @@ In Serial Monitor, send `1`, `2`, or `3` to simulate low, medium, or high precip
 ## Implementation
 
 The sketch uses ultrasonic time-of-flight measurements, exponential smoothing, hysteresis, and a three-reading confirmation to prevent rapid state switching. It refreshes weather every ten minutes, retains recently cached forecasts when requests fail, and draws animated, condition-specific artwork using a TFT_eSPI sprite. The servo moves gradually between angles without a blocking sweep loop. This classroom prototype disables TLS certificate verification; a deployed device should use a trusted CA certificate.
+
+## Demo
+
+<!-- Add the actual video or GIF at media/demo.gif and uncomment the next line.
+![Weather Butler: sleeping, greeting, and revealing the weather](media/demo.gif)
+--><img width="800" height="1422" alt="weather-butler-gif-comp" src="https://github.com/user-attachments/assets/5a6b468d-6103-4fe5-9eba-8a84ea058eb0" />
+
+[Read more about the design and development process on my blog.](https://app.notion.com/p/Final-Project-4374a92f475b80efb4d4d1a3838b7c0d?source=copy_link)
 
 ## References
 
