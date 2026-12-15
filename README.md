@@ -76,7 +76,7 @@ The divider reduces a nominal 5V echo to 3V. Connect all grounds together. Disco
 3. Wire the circuit as shown above. Open [weather_butler.ino](arduino/weather_butler/weather_butler.ino).
 4. Set the Wi-Fi SSID and password for your network. Keep any private Wi-Fi password out of your public repository. The sketch defaults to NYC; change the coordinates and timezone in `WEATHER_URL` for another location.
 5. Upload the sketch. Open Serial Monitor at **115200 baud** and verify distance readings and weather data. Approach the sensor to test all three interaction states.
-6. Print the [enclosure](cad/Weather-Enclosure-final.stl) and [umbrella horn](cad/Umbrella Servo Horn.stl). Install the sensor with its transducers facing forward and header pins facing up, align the LCD with its window, and mount the servo with its shaft projecting forward. Route USB-C through the side opening. Secure components and check the horn's clearance through its full sweep. Use the servo's 90° rest position to align the horn sideways before testing.
+6. Print the [enclosure](cad/Weather-Enclosure-final.stl) and [umbrella horn](cad/UmbrellaServoHorn.stl). Install the sensor with its transducers facing forward and header pins facing up, align the LCD with its window, and mount the servo with its shaft projecting forward. Route USB-C through the side opening. Secure components and check the horn's clearance through its full sweep. Use the servo's 90° rest position to align the horn sideways before testing.
 
 ## Testing
 
